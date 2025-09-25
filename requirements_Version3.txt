@@ -1,0 +1,4 @@
+python-docx
+sentence-transformers
+faiss-cpu
+llama-cpp-python
